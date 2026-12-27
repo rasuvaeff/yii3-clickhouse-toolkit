@@ -182,7 +182,7 @@ final class MigrationsDirectoryResolverTest
     {
         $resolved = (new MigrationsDirectoryResolver())->resolve('Rasuvaeff\\Yii3ClickHouseToolkit\\Tests');
 
-        Assert::same($resolved, dirname(__DIR__) . '/tests');
+        Assert::same($resolved, __DIR__);
     }
 
     public function throwsWhenNoComposerMapExistsAboveTheSearchStart(): void

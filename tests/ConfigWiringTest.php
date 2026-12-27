@@ -306,7 +306,7 @@ final class ConfigWiringTest
 
     public function registersMigrationConsoleCommands(): void
     {
-        $params = require dirname(__DIR__) . '/config/params.php';
+        $params = require __DIR__ . '/../config/params.php';
 
         Assert::same($params['yiisoft/yii-console']['commands'], [
             'clickhouse:migrations:generate' => ClickHouseMigrationsGenerateCommand::class,
@@ -360,7 +360,7 @@ final class ConfigWiringTest
 
         try {
             /** @var array<string, array<string, mixed>> $params */
-            $params = require dirname(__DIR__) . '/config/params.php';
+            $params = require __DIR__ . '/../config/params.php';
             $config = $params['rasuvaeff/yii3-clickhouse-toolkit'];
 
             Assert::same($config['host'], 'ch.from-dotenv');
@@ -396,6 +396,6 @@ final class ConfigWiringTest
             ],
         ];
 
-        return (static fn(array $params): array => require dirname(__DIR__) . '/config/di.php')($params);
+        return (static fn(array $params): array => require __DIR__ . '/../config/di.php')($params);
     }
 }
