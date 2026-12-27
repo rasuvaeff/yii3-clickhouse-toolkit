@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.6.0 — 2026-12-27
+
+- **Changed:** `rasuvaeff/context` ^0.5 or ^1.0. Versions before 0.5 are no longer
+  allowed; with them Composer keeps the previous release of this package.
+
 ## 1.5.0 — 2026-11-28
 
 - Enh #20: Add PHP 8.6 support.
